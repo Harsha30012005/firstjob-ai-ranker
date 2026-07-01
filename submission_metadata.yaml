@@ -1,0 +1,67 @@
+team_name: "FirstJobAI-Ranker"
+
+primary_contact:
+  name: "B.Tech CS Student"
+  email: "harshadhardhavardhan@gmail.com"
+  phone: "+91-8767134574"
+
+team_members:
+  - name: "B.Tech CS Student, 3rd Year"
+    email: "harshadhardhavardhan@gmail.com"
+    role: "Solo Participant — AI Systems Builder"
+
+github_repo: "https://github.com/Harsha30012005/firstjob-ai-ranker"
+
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv --top 100"
+
+compute:
+  platform: "Standard CPU"
+  cpu_cores: 4
+  ram_gb: 8
+  python_version: "3.11"
+  os: "Linux"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Claude"
+
+ai_usage_summary: |
+  Used Claude for architectural discussion and code review.
+  No candidate data was fed to any external LLM.
+  All ranking logic is deterministic and runs fully offline.
+
+methodology_summary: |
+  5-dimensional rule-based semantic ranker with explicit reasoning capture.
+  
+  Dimension 1 — Hard Disqualifier Filter: eliminates consulting-only careers
+  and non-technical roles with zero ML work history before any scoring.
+  
+  Dimension 2 — Career DNA Score (30pts): mines career descriptions for
+  evidence of actual production ML work (deployed systems, ranking/retrieval/
+  recommendation), product company history, and role title match.
+  
+  Dimension 3 — Trust-Weighted Skills Score (30pts): not just keyword presence
+  — endorsements × proficiency × duration = skill trust. Also detects implicit
+  skills from career descriptions that candidates forgot to list.
+  
+  Dimension 4 — Experience & Trajectory Score (20pts): years of experience
+  (5-9 ideal range), location preference, career direction toward ML/AI.
+  
+  Dimension 5 — Behavioral Availability Score (20pts): response rate,
+  recency of platform activity, open-to-work flag, notice period, GitHub activity.
+  
+  Red flag penalties: title-chasing (3+ short stints), ghost candidates
+  (response rate < 10%), inactive 6+ months.
+  
+  Runtime: ~25 seconds for 100K candidates on CPU. No API calls. Fully offline.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
