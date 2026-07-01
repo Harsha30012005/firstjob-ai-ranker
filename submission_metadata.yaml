@@ -20,7 +20,7 @@ compute:
   cpu_cores: 4
   ram_gb: 8
   python_version: "3.11"
-  os: "Linux"
+  os: "Windows 11"
   uses_gpu_for_inference: false
   has_network_during_ranking: false
   pre_computation_required: false
