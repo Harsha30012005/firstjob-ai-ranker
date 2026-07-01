@@ -1,12 +1,12 @@
 team_name: "FirstJobAI-Ranker"
 
 primary_contact:
-  name: "B.Tech CS Student"
+  name: "Harsha Vardhan"
   email: "harshadhardhavardhan@gmail.com"
   phone: "+91-8767134574"
 
 team_members:
-  - name: "B.Tech CS Student, 3rd Year"
+  - name: "Harsha Vardhan"
     email: "harshadhardhavardhan@gmail.com"
     role: "Solo Participant — AI Systems Builder"
 
@@ -21,7 +21,7 @@ compute:
   cpu_cores: 4
   ram_gb: 8
   python_version: "3.11"
-  os: "Linux"
+  os: "Windows 11"
   uses_gpu_for_inference: false
   has_network_during_ranking: false
   pre_computation_required: false
