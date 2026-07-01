@@ -12,6 +12,7 @@ team_members:
 
 github_repo: "https://github.com/Harsha30012005/firstjob-ai-ranker"
 
+sandbox_link: "https://huggingface.co/Harshavardhan30/firstjob-ai-ranker"
 
 reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv --top 100"
 
